@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# the app's own data, and files made when building the .exe
+wallet_data.json
+wallet_data.json.tmp
+wallet_data.json.broken
+build/
+dist/
+*.spec
