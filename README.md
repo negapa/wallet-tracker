@@ -28,6 +28,10 @@ Or `WalletTracker.exe`
 
 ![Income and expenses per month](docs/monthly.png)
 
+## Tests
+```
+python -m unittest discover -s tests
+```
 
 ## Versions
 
